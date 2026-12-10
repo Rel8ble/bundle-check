@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BundleCheck Full Report: find the Amazon bundles at risk on January 11, 2027</title>
+<meta name="description" content="Amazon deactivates seller-made bundles on January 11, 2027. Drop in your All Listings Report and see every listing at risk in seconds. Your file never leaves your browser.">
+<meta property="og:title" content="BundleCheck: find your Amazon bundles at risk on January 11">
+<meta property="og:description" content="Free scan of your All Listings Report. Runs in your browser, nothing is uploaded.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b3fe4'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='white' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="../"><i>✓</i>BundleCheck</a>
+    <span class="indie">Independent tool. Not affiliated with Amazon.</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="chip" id="chip"><b id="days">–</b> <span id="daysWord">days</span> until Amazon's bundle rule</span>
+      <h1>Find the bundles Amazon turns off on January 11.</h1>
+      <p class="sub">From January 11, 2027, most bundles under one ASIN must be packaged by the brand. Drop in your listings report and see which of yours are at risk.</p>
+
+      <div class="card drop" id="drop">
+        <h2>Drop your All Listings Report here</h2>
+        <p>The .txt file from Seller Central. A .csv or a pasted list of titles works too.</p>
+        <div class="row">
+          <button class="primary" id="pick" type="button">Choose file</button>
+          <button id="pasteToggle" type="button">Paste titles</button>
+          <button id="sample" type="button">Try a sample</button>
+        </div>
+        <input type="file" id="file" class="hide" accept=".txt,.tsv,.csv,text/plain,text/csv" aria-label="Listings report file">
+        <div id="pasteBox" class="hide">
+          <textarea id="paste" aria-label="Listing titles, one per line" placeholder="One listing per line. Start a line with the ASIN if you have it:&#10;B0XXXXXXXX  Coffee Variety Pack with Mug Bundle"></textarea>
+          <div class="row"><button class="primary" id="pasteRun" type="button">Scan these</button></div>
+        </div>
+        <p class="private">🔒 Runs in your browser. Your file is never uploaded, stored or sent anywhere.</p>
+      </div>
+
+      <details class="how">
+        <summary>Where do I get the report?</summary>
+        <p>In Seller Central, search for <b>Inventory Reports</b>, choose <b>All Listings Report</b>, click Request Report, then download the .txt file when it is ready. It lists every listing with its title, SKU, ASIN and fulfillment channel. That is all this tool reads.</p>
+      </details>
+    </section>
+
+    <section id="results" class="hide" aria-live="polite">
+      <p class="headline" id="headline"></p>
+      <div class="stats" id="stats"></div>
+      <div class="bar" id="bar" aria-hidden="true"></div>
+      <div class="tools">
+        <span class="note" id="showing"></span>
+        <span class="row" style="margin:0">
+          <button id="all" type="button">Show every listing</button>
+          <button id="export" class="primary hide" type="button">Download CSV</button>
+        </span>
+      </div>
+      <div class="list" id="list"></div>
+
+      <div class="card lock hide" id="lock">
+        <h3><span id="lockCount">0</span> more listings in this view</h3>
+        <p>The free scan shows the first 10. The full report shows every one, with the reason, the exemption to check and what to do.</p>
+        <ul>
+          <li>Every flagged listing, sortable by risk</li>
+          <li>CSV export for your team or prep center</li>
+          <li>Letter-of-authorization request, written for each brand</li>
+          <li>Decision tracker: letter, Virtual Bundle, sell through or remove</li>
+        </ul>
+        <div><a class="btn primary buy" href="#">Get the full report: $29 one time</a></div>
+        <p class="private">Paid through Gumroad. You get a private link; scan as many reports as you like.</p>
+      </div>
+
+      <div class="card kit hide" id="kit">
+        <h3>Letter-of-authorization request</h3>
+        <p class="private" style="margin:0">Set a listing's decision to "Requesting letter" above and it is added to the list. Send this to the brand. Never write or edit the letter yourself: it has to come from the brand.</p>
+        <div class="grid">
+          <label>Brand<input type="text" id="kBrand" placeholder="Brand name"></label>
+          <label>Your store<input type="text" id="kStore" placeholder="Store name on Amazon"></label>
+          <label>Your name<input type="text" id="kName" placeholder="Your name"></label>
+        </div>
+        <pre class="letter" id="letter"></pre>
+        <div class="row" style="justify-content:flex-start"><button class="primary" id="copyLetter" type="button">Copy request</button></div>
+      </div>
+    </section>
+
+    <section class="info">
+      <div class="card">
+        <h3>What Amazon announced</h3>
+        <ul>
+          <li>Effective January 11, 2027, most bundles listed as a single ASIN must be packaged by the original manufacturer or brand.</li>
+          <li>Noncompliant bundles are deactivated and show as listing violations in Account Health.</li>
+          <li>You can sell noncompliant inventory until January 11. After that, FBA stock needs a removal order.</li>
+        </ul>
+        <p class="private"><a href="https://sellercentral.amazon.com/seller-forums/discussions/t/da850a57-839d-4e38-a96f-298dbc450b69" target="_blank" rel="noopener">Read Amazon's announcement</a> (Seller Central login needed).</p>
+      </div>
+      <div class="card">
+        <h3>What still works</h3>
+        <ul>
+          <li>A letter of authorization from the brand owner or manufacturer, uploaded in Account Health if you are flagged.</li>
+          <li>Virtual Bundles, for brand owners and authorized resellers.</li>
+          <li>Bundles in gifting browse nodes and camera product types.</li>
+          <li>Bundles in Books, Music, Video, DVD and Video Games, with gift cards, with service plans, or with a secondary generic product.</li>
+          <li>Multi-brand Consumables bundles, with letters of authorization.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card faq">
+      <details><summary>Is my report uploaded anywhere?</summary><p>No. The file is read by your own browser and the scan runs on your device. Nothing is sent to a server, and closing the tab clears it. You can turn off your internet after the page loads and it still works.</p></details>
+      <details><summary>How does it decide what is at risk?</summary><p>It reads each listing title for bundle wording ("bundle", "combo", "variety pack", "gift set", items joined with "+"), then checks for the exemptions Amazon named. Amazon has not published a technical definition of a bundle, so treat the result as a list to review, not a ruling. A bundle the brand packed itself is compliant, and only you know that.</p></details>
+      <details><summary>What about multipacks, sets and kits?</summary><p>Amazon's announcement is about bundles and does not mention multipacks. Sets and kits packed by the brand are fine. They are listed separately so you can check the ones you assembled yourself.</p></details>
+      <details><summary>Can you get me a letter of authorization?</summary><p>No, and nobody legitimate can. The letter has to come from the brand owner or manufacturer. The full report writes the request you send them.</p></details>
+      <details><summary>Is this official?</summary><p>No. BundleCheck is an independent tool and is not affiliated with or endorsed by Amazon. It is not legal advice. Check Amazon's own policy page before you act.</p></details>
+    </section>
+  </main>
+
+  <footer>BundleCheck by Rel8ble · Rules read from Amazon's announcement on December 10, 2026</footer>
+</div>
+<script>window.BC_FULL=true;window.BC_BASE='../';</script>
+<script src="../rules.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

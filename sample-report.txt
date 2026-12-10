@@ -1,0 +1,31 @@
+item-name	seller-sku	asin1	price	quantity	fulfillment-channel	status
+Two Rivers Coffee Flavored Coffee Pods Compatible with Keurig K Cup Brewers, Assorted Variety Pack Flavored Coffee, 40 Count	SKU-1001	B00GR92ZEW	9.99	5	DEFAULT	Active
+medicube Starter Kit Kojic Brightening Essentials, Mini 4-Step Skincare Set	SKU-1002	B07YPX9N6X	11.49	8	AMAZON_NA	Active
+Kitchen Utensils Set,18-Piece Cooking Utensils and Knife Set,Black	SKU-1003	B094PTSRP9	12.99	11	AMAZON_NA	Active
+Nintendo Switch™ 2 + Nintendo Switch Sports Resort™ Bundle	SKU-1004	B09CPKRSMJ	14.49	14	DEFAULT	Active
+HOMEXCEL Sponges Kitchen 24 Pack, Non Scratch Scrub Dish Sponge for Dishes	SKU-1005	B0BWHJ1FNK	15.99	17	AMAZON_NA	Active
+CAROTE 20pcs Pots and Pans Set, Nonstick Cookware Sets	SKU-1006	B0C1YBPJ43	17.49	20	AMAZON_NA	Active
+18/10 Stainless Steel Kitchen Utensils Set with Holder for Countertop	SKU-1007	B0C4H2H83H	18.99	23	DEFAULT	Active
+Homaxy Cotton Terry Kitchen Towels and Dishcloths Set of 8, Black	SKU-1008	B0CW3G9BPM	20.49	26	AMAZON_NA	Active
+Holikme 6 Pack Dish Brush with Bottle Brush Scrub Brush Straw,Yellow	SKU-1009	B0D96PVGJ5	21.99	29	AMAZON_NA	Active
+Nespresso Vertuo, Variety Pack, Mixed Roast, 30-Count Coffee Pods	SKU-1010	B0DCW5VTCH	23.49	32	DEFAULT	Active
+Keurig® Coffee Lover's Collection Variety Pack, Keurig Single Serve K-Cup Pods, 60ct	SKU-1011	B0DCW6HDX7	24.99	35	AMAZON_NA	Active
+12A Body Wave Human Hair Bundles 16 18 20 22 Inch Brazilian Hair 4 Bundles	SKU-1012	B0DHZ6DVXL	26.49	38	AMAZON_NA	Active
+Body Wave Bundles Human Hair 14 16 18 Inch Unprocessed Brazilian Virgin	SKU-1013	B0DK38G5MK	27.99	41	DEFAULT	Active
+12A Human Hair Bundles 20 22 24 26 Inch Body Wave 100% Unprocessed Brazilian Virgin Hair 4 Bundles Human Hair Extensions Quick Weave	SKU-1014	B0DPS92JD9	29.49	44	AMAZON_NA	Active
+Sooryehan Hyobidam Fermented Premium Skincare Gift Set (13.53 fl oz)	SKU-1015	B0F3C63N6J	30.99	47	AMAZON_NA	Active
+Neutrogena Holiday Hero Skincare Gift Set, 4 Items	SKU-1016	B0F6WBMPF4	32.49	50	DEFAULT	Active
+Hiearcool Waterproof Phone Pouch, Waterproof Phone Case, Black&Green 2-Pack	SKU-1017	B0F8GNN4WR	33.99	53	AMAZON_NA	Active
+Morcster Chef: A LitRPG Complete Series Bundle (Morcster Chef Box Sets Book 1)	SKU-1018	B0FH45SCX3	35.49	56	AMAZON_NA	Active
+BYOMA So Hydrated Travel Size Gift Set - Skincare Minis (30ml, 15ml, 15ml)	SKU-1019	B0G161NPZF	36.99	59	DEFAULT	Active
+Pokémon TCG: Mega Evolution—Ascended Heroes Booster Bundle	SKU-1020	B0G3CV6Z9D	38.49	62	AMAZON_NA	Active
+Anua Salmon DNA PDRN Glow Essential Starter Kit	SKU-1021	B0GHSNKQDZ	39.99	65	AMAZON_NA	Active
+Polaroid Now 3rd Generation I-Type Instant Camera + Film Bundle - Now Black Camera + 16 Color Photos (6560)	SKU-1022	B0GKM5LWYC	41.49	68	DEFAULT	Active
+SUNLU PLA+2.0 3D Printer Filament, Multicolor Bundle, 16 Colors	SKU-1023	B0GRGT4JWM	42.99	71	AMAZON_NA	Active
+SKIN1004 Poremizing Travel Kit, Korean Skin Care Starter Kit, Gift Set	SKU-1024	B0H1C2BCYM	44.49	74	AMAZON_NA	Active
+Luckstar Body Wave Bundles Human Hair Raw Hair 3 Bundles 18 20 22 Inch	SKU-1025	B0H9KJFBTW	45.99	77	DEFAULT	Active
+2 Pack Cute Bear Bow Phone Case for iPhone SE 2022 / 2020/ 7 / 8 4.7"	SKU-1026	B0HDBGS1CS	47.49	80	AMAZON_NA	Active
+Straight Bundles Human Hair 12 14 16 Brazilian Hair Extensions Quick Weave	SKU-1027	B0HGL3H3NP	48.99	83	AMAZON_NA	Active
+15A Cambodian Body Wave Bundles, 3 Bundles 18 20 22 Inch,	SKU-1028	B0HH89Y61Z	50.49	86	DEFAULT	Active
+FUJIFILM Instax Mini 12 Instant Camera Holiday Bundle 2026, Mint Green	SKU-1029	B0HR87GRW5	51.99	89	AMAZON_NA	Active
+Aurora Teagarden Mysteries: A Bundle of Trouble	SKU-1030	B0HSXCX8KR	53.49	92	AMAZON_NA	Active

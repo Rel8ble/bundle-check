@@ -127,7 +127,12 @@
     var blob = new Blob([R.toCsv(state.audit.rows.filter(function (r) { return r.level !== 'clear'; }))], { type: 'text/csv' });
     var a = el('a', { href: URL.createObjectURL(blob), download: 'bundle-audit.csv' }); document.body.appendChild(a); a.click(); a.remove();
   });
-  Array.prototype.forEach.call(document.querySelectorAll('.buy'), function (b) { b.href = BUY; });
+  // Gumroad's daily product cap delayed checkout to Dec 11, 2026 3 PM Eastern; before that, say so instead of linking to a 404
+  var OPEN = Date.UTC(2026, 11, 11, 20, 0);
+  Array.prototype.forEach.call(document.querySelectorAll('.buy'), function (b) {
+    if (Date.now() < OPEN) { b.removeAttribute('href'); b.setAttribute('aria-disabled', 'true'); b.textContent = 'Full report: $29. Checkout opens December 11, 3 PM Eastern'; }
+    else b.href = BUY;
+  });
 
   /* ---------- letter request (full version) ---------- */
   function letter() {
